@@ -28,7 +28,7 @@
      - all main features are usable in reasonable amount of selected categories
      - small scalable deployment in one data center
    - preparations:
-     - select features for the release
+     - select features for the release (probably Android app)
      - implement those features
    - release:
      - start small promotional campaign

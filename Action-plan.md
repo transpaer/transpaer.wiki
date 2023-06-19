@@ -1,4 +1,4 @@
-1. Iteration 1:
+1. Iteration 1 (alpha):
    - scope:
      - only data available publicly
      - not all features have to be fully usable (it's just a demo)
@@ -10,7 +10,7 @@
      - select small number of initial testers (only those selected people know about the project)
      - over several weeks gather opinions and proposals from testers
    
-2. Iteration 2:
+2. Iteration 2 (beta):
    - scope:
      - only data available publicly
      - all main features are usable in a few selected categories
@@ -22,7 +22,7 @@
      - in a small, limited scope invite some early adopters
      - over several weeks gather opinions and proposals from testers
 
-3. Iteration 3:
+3. Iteration 3 (MVP):
    - scope:
      - only data available publicly
      - all main features are usable in reasonable amount of selected categories
@@ -35,7 +35,7 @@
      - start crowd-funding campaign
      - over several weeks gather opinions and proposals from testers
 
-4. Iteration 4:
+4. Iteration 4 (public):
    - scope:
      - actively ask companies/certifiers for more data not available publicly 
      - all main features are usable in reasonable amount of selected categories

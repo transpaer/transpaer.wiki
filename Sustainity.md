@@ -25,7 +25,7 @@ Users can see all the information that was used for that scoring, e.g. informati
 
 That demo is far from being complete as the data is patchy. Only the category of electronic devices gives has enough information to give a decent experience but this will improve as we add more data sources.   
 
-# Futures in progress
+# Future features
 
 Aside of that we want to:
  - implement barcode scanning to simplify looking for items (e.g. while shopping in a physical shop)

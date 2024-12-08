@@ -18,18 +18,6 @@ Sustainability, eco-friendliness, social responsibility and all that staff does 
 
 **The long-term goal of the project is to aid creation of a fully circular economy where products are designed to be easily recycled or bio-degraded and the cost of recycling is included in their price. Ultimately, the data we need would cover all details of the supply chain of companies, so we can exactly trace the sources of all components or ingredients of a given product. That data does not exist right now, but if enough people change their consumption habits, this will be a market force strong enough to shift the corporate mindset and open a way to a real free-market circular economy.**
 
-## Why would you want to donate to this project?
-
- - You want to reduce you footprint, but you don't have time to do all the research. This app can become your time saver on the journey to your carbon neutrality.
-
- - You are already very dedicated to sustainability, but realize that not everybody has time or money for that. 
-
- - You are actually not interested in sustainability, but you would find it handy to have an app that informs you about other qualities of the products you buy? Were they made in your country? Are they vegan-friendly? Do they come from counties possessing nuclear or biological weapons?  
-
- - You are a fan of free market, but realized that it had never really existed, because consumers never have full information about products they buy. How about an app that could estimate the hidden cost not included in the prices?
-
- - You are a fan of socialism, but realized that governments don't do enough to protect workers, consumers and environment.  
-
 ## Current features
 
 That's the long-term vision. But we have to start small. We have prepared a demo showcasing some of the features we want to implement:
@@ -61,6 +49,18 @@ Currently the demo is available as a web-page, but we also want to implement
 All those features require interpreting and processing a lot of data, so we are in progress of preparing a file format standard that will facilitate sharing the information between the producers, certifying organizations and us.
 
 Those are just some basic feature ideas, and we expect to learn more more detailed ideas as the project grows. We should connect with experts and researchers to develop them, because they will know all the nuances that we don't realize.
+
+## Why would you want to donate to this project?
+
+ - You want to reduce your footprint, but you don't have time to do all the research. This app can become your time saver on the journey to your carbon neutrality.
+
+ - You are already very dedicated to sustainability, but realize that not everybody has time or money for that. 
+
+ - You are actually not interested in sustainability, but you would find it handy to have an app that informs you about other qualities of the products you buy? Were they made in your country? Are they vegan-friendly? Do they come from counties possessing nuclear or biological weapons?
+
+ - You are a fan of free market, but realized that it had never really existed, because consumers never have full information about products they buy. How about an app that could estimate the hidden cost not included in the prices?
+
+ - You are a fan of socialism, but realized that governments don't do enough to protect workers, consumers and environment - more grass-root action is needed. 
 
 ## How are we going to spend the money
 

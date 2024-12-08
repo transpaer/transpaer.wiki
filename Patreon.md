@@ -64,17 +64,17 @@ Those are just some basic feature ideas, and we expect to learn more more detail
 
 ## How are we going to spend the money
 
-**-100 / month** - $100 is the minimum we have to pay for servers, so the donations don't even cover our costs. We will keep the demo alive for some time and wait to more donations.
+ - **$0-100 / month** - $100 is the minimum we have to pay for servers, so the donations don't even cover our costs. We will keep the demo alive for some time and wait to more donations.
 
-**00-00 / month** - that's a motivating amount. I will work for a few ours on weekends to improve the demo.
+ - **$100-1000 / month** - that's a motivating amount. I will work for a few ours on weekends to improve the demo.
 
-**000-2000 / month** - we can start a foundation and hire one person to work 1 day per week on community management
+ - **$1000-2000 / month** - we can start a foundation and hire one person to work 1 day per week on community management
 
-**000-4000 / month** - hire second person to work 1 day per week on software development
+ - **$2000-4000 / month** - hire second person to work 1 day per week on software development
 
-**000-10000 / month** - keep the team small, increase the time spent on the project
+ - **$4000-10000 / month** - keep the team small, increase the time spent on the project
 
-**0000+ / month** - keep growing the team
+ - **$10000+ / month** - keep growing the team
 
 ## Alternative ways of funding
 

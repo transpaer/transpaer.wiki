@@ -1,4 +1,4 @@
-This project aims to develop an app that enables users to find verified information about sustainability of products they buy (all in one place) and empowers them to shop with confidence that they make responsible consumption choices.
+**This project aims to develop an app that enables users to find verified information about sustainability of products they buy (all in one place) and empowers them to shop with confidence that they make responsible consumption choices.**
 
 ## Goals
 

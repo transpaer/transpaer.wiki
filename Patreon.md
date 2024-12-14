@@ -26,7 +26,7 @@ https://sustainity.dev/
 
 At the current stage we are trying to gather as much information available publicly as possible. There are many organizations that certify producers or products satisfying some chosen by them criteria. Some of them offer their data in a computer-readable format. We can take them, and try to combine them (figuring out if they refer to the same items or companies) to give the users a summary and some evaluation if the products are good or are there better alternatives.
 
-Currently we offer a simple text search where users can search for a product or company with a text phrase, EAN, GTIN or website address. E.g. if a user enters "fairphone" they will see a list of results including one company and several phone models. After selecting them, they can read a short description (coming from Wikidata), learn that Fairphone is a "B Corporation" and some of their phones were certified by TCO. Using that info we score each product in some categories. Each product page also shows the top-scoring products from the same categories as alternatives.
+Currently we offer a simple text search where users can search for a product or company with a text phrase, EAN, GTIN or website address. E.g. if a user enters "fairphone" they will see a list of results including one company and several phone models. After selecting them, they can read a short description (coming from Wikidata), learn that Fairphone is a "B Corporation" and some of their phones were certified by TCO. Using info like that we score each product in some categories. Each product page also shows the top-scoring products from the same categories as alternatives.
 
 Users can see all the information that was used for that scoring, e.g. information about certifying organizations, to continue the research on their own.
 
@@ -56,11 +56,11 @@ Those are just some basic feature ideas, and we expect to learn more more detail
 
  - You are already very dedicated to sustainability, but realize that not everybody has time for research so they need help with that.
 
- - You are actually not interested in sustainability, but you would find it handy to have an app that informs you about other qualities of the products you buy? Were they made in your country? Are they vegan-friendly? Do they come from counties possessing nuclear or biological weapons? Is the company owned by a billionaire?
+ - You are actually not interested in sustainability, but you would find it handy to have an app that informs you about other qualities of the products you buy. E.g. were they made in your country? How long is their file-span? Are they vegan-friendly? Do they come from counties possessing nuclear or biological weapons? Is the company owned by a selfish billionaire?
 
  - You are a fan of free market, but realized that it had never really existed, because consumers never have full information about products they buy. How about an app that could estimate the hidden cost not included in the prices?
 
- - You are a fan of socialism, but realized that governments don't do enough to protect workers, consumers and environment - more grass-root action is needed. Let's take our future in our hands!
+ - You are a fan of socialism, but realized that governments don't do enough to protect workers, consumers and environment - more grass-root action is needed.
 
 ## How are we going to spend the money
 
@@ -98,6 +98,6 @@ Once the project becomes more popular, alternative sources of income may include
 
 The project currently has one member who can devote only a few hours per week. The project needs more hands to work on it, and that means money to pay for that work.
 
-The current goal is to gather enough money to create a foundation and hire one software developer and one community manager part time (maybe 8 hours per week).
+**The current goal is to gather enough money to create a foundation and hire one software developer and one community manager part time (maybe 8 hours per week).**
 
 **Thank you for your support and motivation!**

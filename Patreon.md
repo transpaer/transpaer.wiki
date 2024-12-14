@@ -60,7 +60,8 @@ Those are just some basic feature ideas, and we expect to learn more more detail
 
  - You are a fan of free market, but realized that it had never really existed, because consumers never have full information about products they buy. How about an app that could estimate the hidden cost not included in the prices?
 
- - You are a fan of socialism, but realized that governments don't do enough to protect workers, consumers and environment - more grass-root action is needed. 
+ - You are a fan of socialism, but realized that governments don't do enough to protect workers, consumers and environment - more grass-root action is needed. Let's take our future in our hands!
+
 ## How are we going to spend the money
 
  - **$0-100 / month** - $100 is the minimum we have to pay for servers, so the donations don't even cover our costs. We will keep the demo alive for some time and wait to more donations.
@@ -97,6 +98,6 @@ Once the project becomes more popular, alternative sources of income may include
 
 The project currently has one member who can devote only a few hours per week. The project needs more hands to work on it, and that means money to pay for that work.
 
-The current goal is to gather enough money to create a foundation and hire one software develop and one community manager part time (maybe 8 hours per week).
+The current goal is to gather enough money to create a foundation and hire one software developer and one community manager part time (maybe 8 hours per week).
 
 **Thank you for your support and motivation!**
